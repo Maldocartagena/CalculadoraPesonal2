@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "840344532708",
+    "firebase_url": "https://calculadorapersonal-default-rtdb.firebaseio.com",
+    "project_id": "calculadorapersonal",
+    "storage_bucket": "calculadorapersonal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840344532708:android:00c5299e0bfb4921711ef1",
+        "android_client_info": {
+          "package_name": "com.example.calculadorapersonal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2BSYGENvxM-0pJA5I8oQq9os-PA_8Peo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
